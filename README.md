@@ -15,7 +15,7 @@ Signed backups of my profile can be downloaded from [github](https://github.com/
 - [**Dispatch**](https://github.com/paulmillr/dispatch) - macOS terminal app with Chat Mode and native tmux/herdr tabs
 - [**noble**](https://paulmillr.com/noble/) cryptography, [**scure**](https://paulmillr.com/noble/#scure) micro-libraries, [chokidar](https://github.com/paulmillr/chokidar), [encrypted-dns](https://github.com/paulmillr/encrypted-dns), [nip44](https://github.com/paulmillr/nip44)
 
-CI status table:
+The status table:
 
 | Project | NPM    | CI |
 |---------|--------|----|
