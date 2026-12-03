@@ -29,24 +29,11 @@ const gh_jsr = {
   "micro-ftch": "@paulmillr/micro-ftch",
   "micro-wrkr": "@paulmillr/micro-wrkr",
 };
-const misc_list = {
-  "noble-hashes": ci_info("noble-hashes", "fuzz.yml"),
-  "noble-curves": ci_info("noble-curves", "fuzz.yml"),
-  "noble-ciphers": ci_info(
-    "noble-ciphers",
-    "fuzz.yml"
-  ),
-  "noble-post-quantum": ci_info("noble-post-quantum", "fuzz.yml"),
-  "scure-btc-signer": ci_info(
-    "scure-btc-signer",
-    "test-slow.yml"
-  ),
-};
 function buildTable(list) {
   const strs = list.map(badges).join("\n");
   console.log(`
-| Project | NPM    | JSR | CI | Misc |
-|---------|--------|-----|----|------|
+| Project | NPM    | CI |
+|---------|--------|----|
 ${strs}
 `);
 }
@@ -75,8 +62,7 @@ function jsr_info(pkg) {
  * @returns string
  */
 function badges(pkg) {
-  const misc = misc_list[pkg] ?? "";
-  return `| [${pkg}](https://github.com/${user}/${pkg}) | ${npm_info(pkg)} | ${jsr_info(pkg)} | ${ci_info(pkg)} | ${misc} |`;
+  return `| [${pkg}](https://github.com/${user}/${pkg}) | ${npm_info(pkg)} | ${ci_info(pkg)} |`;
 }
 
 buildTable(Object.keys(gh_jsr));
