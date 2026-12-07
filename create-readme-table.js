@@ -45,8 +45,8 @@ const misc_list = {
 function buildTable(list) {
   const strs = list.map(badges).join("\n");
   console.log(`
-| Project | NPM    | JSR | CI | Misc |
-|---------|--------|-----|----|------|
+| Project | NPM    | CI | Misc |
+|---------|--------|----|------|
 ${strs}
 `);
 }
@@ -76,7 +76,7 @@ function jsr_info(pkg) {
  */
 function badges(pkg) {
   const misc = misc_list[pkg] ?? "";
-  return `| [${pkg}](https://github.com/${user}/${pkg}) | ${npm_info(pkg)} | ${jsr_info(pkg)} | ${ci_info(pkg)} | ${misc} |`;
+  return `| [${pkg}](https://github.com/${user}/${pkg}) | ${npm_info(pkg)} | ${ci_info(pkg)} | ${misc} |`;
 }
 
 buildTable(Object.keys(gh_jsr));
