@@ -8,8 +8,8 @@ Signed backups of my profile can be downloaded from [github](https://github.com/
 
 🔭 I’m currently working on:
 
-- [**Dispatch**](https://github.com/paulmillr/dispatch) - macOS terminal app with Chat Mode and native tmux/herdr tabs
 - [**noble**](https://paulmillr.com/noble/) cryptography, [**scure**](https://paulmillr.com/noble/#scure) micro-libraries, [chokidar](https://github.com/paulmillr/chokidar), [encrypted-dns](https://github.com/paulmillr/encrypted-dns), [nip44](https://github.com/paulmillr/nip44), [dotfiles](https://github.com/paulmillr/dotfiles)
+- [**Dispatch**](https://github.com/paulmillr/dispatch) - macOS terminal app with Chat Mode and native tmux tabs
 - [research](https://github.com/paulmillr/research) whitepapers
 
 ---
